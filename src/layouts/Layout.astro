@@ -22,7 +22,7 @@ export interface Props {
   description?: string;
 }
 
-const { title = '赣州到广东物流专线_当天发货次日达 - 新大物流', description = '新大物流经营赣州、南康↔广州、佛山、中山、顺德物流专线，百余部自有及签约车辆、粤赣六处直营网点，当天发货次日到达，太平洋保险承保，南康家具运输直提直送、简单拆装。询价：15717088088' } = Astro.props;
+const { title = '赣州到广东物流专线_当天发货次日达 - 新大物流', description = '新大物流经营赣州、南康↔广州、佛山、中山、顺德物流专线，自有大型货车5部、签约社会货车100多部、粤赣各3处直营网点，当天发货次日到达，太平洋保险承保，南康家具运输直提直送、简单拆装。询价：15717088088' } = Astro.props;
 ---
 
 <!DOCTYPE html>
@@ -74,7 +74,7 @@ const { title = '赣州到广东物流专线_当天发货次日达 - 新大物�
       "url": "https://www.xinda56.cn",
       "logo": "https://www.xinda56.cn/images/logistics-warehouse.jpg",
       "description": "专业从事赣州至广东往返专线运输，自有车队，今天发货明天到达",
-      "foundingDate": "2011",
+      "foundingDate": "1998",
       "contactPoint": {
         "@type": "ContactPoint",
         "telephone": "15717088088",
@@ -110,6 +110,15 @@ const { title = '赣州到广东物流专线_当天发货次日达 - 新大物�
         "closes": "18:00"
       },
       "department": departments,
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "新大物流"
+      }
+    }, {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "赣州鑫大物流有限公司",
+      "description": "新大物流品牌运输合同签约与开票主体",
       "parentOrganization": {
         "@type": "Organization",
         "name": "新大物流"

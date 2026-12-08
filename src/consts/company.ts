@@ -17,6 +17,10 @@ export const COMPANY = {
   // 品牌主体结构：对外宣传以赣州开发区新大货运部为主，简称“新大物流”
   brandOwner: '赣州开发区新大货运部',
   affiliatedCompanies: ['赣州市南康区新大物流有限公司', '赣州鑫大物流有限公司'],
+  // 运输合同签约与开票主体（2026-12-08 客户确认）
+  contractEntity: '赣州鑫大物流有限公司',
+  // 品牌主体成立口径：1998 年开始从事货运业务
+  foundingYear: '1998',
 } as const;
 
 // 服务理念
@@ -29,17 +33,17 @@ export const PHILOSOPHY = {
 
 // 核心数据
 export const STATS = [
-  { label: '服务车辆', value: '100+', suffix: '辆', icon: 'truck' },
+  { label: '自有及签约车辆', value: '100+', suffix: '部', icon: 'truck' },
   { label: '直营网点', value: '6', suffix: '处直达', icon: 'network' },
-  { label: '行业经验', value: '20+', suffix: '年', icon: 'experience' },
-  { label: '客户满意', value: '99', suffix: '%', icon: 'satisfaction' },
+  { label: '行业经验', value: '28', suffix: '年', icon: 'experience' },
+  { label: '团队规模', value: '50', suffix: '人', icon: 'satisfaction' },
 ] as const;
 
 // 核心优势
 export const ADVANTAGES = [
   {
     title: '运力雄厚',
-    desc: '自有及合约车辆185台，收发货场地1000㎡+，仓储面积5600㎡+',
+    desc: '自有大型货车5部、签约社会货车100多部，收发货场地1000㎡+，仓储面积5600㎡+',
     icon: 'truck',
   },
   {
@@ -65,7 +69,7 @@ export const SERVICES = [
     title: '整车运输',
     desc: '赣州↔广东往返整车运输，天天发车，准时准点',
     details: [
-      '自有8部大型新货车，合约车辆百余部',
+      '自有大型货车5部，签约社会货车100多部',
       '当天装车，当天发运',
       '点对点直达，中途不中转',
       '可预约保险，全程无忧',
